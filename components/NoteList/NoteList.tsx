@@ -35,7 +35,7 @@ export default function NoteList({ notes }: NoteListProps) {
           <p className={css.content}>{content}</p>
           <div className={css.footer}>
             <span className={css.tag}>{tag}</span>
-            <Link href={`/notes/${id}`} className={css.button}>
+            <Link href={`/notes/${id}`} className={css.tag}>
               View details
             </Link>
             <button className={css.button} onClick={() => onDelete(id)}>
