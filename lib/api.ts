@@ -18,7 +18,7 @@ export const fetchNotes = async (
   perPage: number = 12
 ): Promise<NoteResponse> => {
   const res = await axios.get<NoteResponse>(
-    "https://notehub-public.goit.study/api/notessss",
+    "https://notehub-public.goit.study/api/notes",
     {
       params: { search, page, perPage },
       headers: {
